@@ -1,9 +1,9 @@
 # Roberto C. Torres
 
-**Enterprise onboarding · SaaS implementation · AI workflows**  
+**Client advocacy · Technical account management · Cross-functional orchestration · Enterprise AI workflows**  
 Tampa, Florida · English & Spanish · [Explore Florida Political Intelligence](https://florida-political-intelligence.pages.dev/)
 
-I help executives and technical teams agree on what needs to happen before a rollout can go ahead. I build tools that make it easier to see which decisions are still open, who owns them and what evidence would change the answer.
+I am a bilingual client advocate and enterprise onboarding leader. I orchestrate engineering, compliance, IT support, onboarding, operations and external vendors to translate customer requirements into actionable implementation plans. I combine stakeholder engagement, project management and AI-powered workflows to resolve escalations, manage delivery risks and drive customer success.
 
 ## ClickUp recognition & AI adoption
 
@@ -13,7 +13,7 @@ My company transitioned from Asana to ClickUp, and I immediately saw its potenti
 
 ## From client relationships to software delivery
 
-I studied political science at the University of Puerto Rico, Río Piedras, and worked in government. I spent 12 years at JPMorgan Chase. I moved from Relationship Banker to Private Client Banker. Managing a book of clients taught me to ask a second question before recommending a solution.
+I studied political science at the University of Puerto Rico, Río Piedras (1998 – May 2003), and worked in government. I spent 12 years at JPMorgan Chase. I moved from Relationship Banker to Private Client Banker. Managing a book of clients taught me to ask a second question before recommending a solution.
 
 Today I lead a four-person onboarding team in cybersecurity. I run discovery meetings, walk clients through SaaS options and coordinate work across IT, engineering, vendors and compliance. I typically manage 20 six-month onboarding projects alongside seven shorter deployments.
 
