@@ -5,6 +5,12 @@ Tampa, Florida · English & Spanish · [Explore Florida Political Intelligence](
 
 I help executives and technical teams agree on what needs to happen before a rollout can go ahead. I build tools that make it easier to see which decisions are still open, who owns them and what evidence would change the answer.
 
+## ClickUp recognition & AI adoption
+
+**Verified ClickUp Power User — top 10% globally in platform usage.**
+
+My company transitioned from Asana to ClickUp, and I immediately saw its potential. As an early adopter of ClickUp AI, I have experienced the platform’s evolution firsthand, from workflow automation to AI agents. I use these capabilities to support enterprise onboarding, identify implementation risks and coordinate cross-functional teams.
+
 ## From client relationships to software delivery
 
 I studied political science at the University of Puerto Rico, Río Piedras, and worked in government. I spent 12 years at JPMorgan Chase. I moved from Relationship Banker to Private Client Banker. Managing a book of clients taught me to ask a second question before recommending a solution.
